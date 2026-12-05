@@ -1,0 +1,30 @@
+{
+  "name": "nektrix",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A bilingual Minecraft Bedrock addon publishing platform.",
+  "scripts": {
+    "dev": "node server/index.js",
+    "build": "vite build",
+    "start": "node server/index.js --production",
+    "check": "node --check server/index.js && vite build",
+    "test": "node scripts/smoke-test.mjs"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "compression": "^1.8.1",
+    "express": "^4.21.2",
+    "lucide-react": "^0.468.0",
+    "multer": "^2.0.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright": "^1.51.0",
+    "sharp": "^0.33.5",
+    "vite": "^6.1.0"
+  }
+}
